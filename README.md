@@ -27,3 +27,4 @@
 Ответ: Пробелы по краям или подряд создают пустые элементы массива которые ошибочно считаются словами. Метод RemoveEmptyEntries удаляет эти пустые части
 
 Результат
+<img width="405" height="362" alt="image" src="https://github.com/user-attachments/assets/bea348b2-84ed-4d13-9c2d-1f6f28539576" />
